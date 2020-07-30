@@ -1,4 +1,4 @@
-Para ser parte de nuestros eventos online como charlista, realiza éstos pasos:
+Para ser parte de nuestros eventos online como charlista, realiza estos pasos:
 
 1. [Abre un issue](https://github.com/mozillachile/EventOnline/issues/new?assignees=iformas%2C+lourcastillo&labels=&template=propuesta-de-charla.md&title=%5BPropuesta+para+mi+charla%5D) y completa la plantilla con los detalles de tu charla.
 2. Espera que se inicie una conversación sobre tu propuesta y opcionalmente haz cambios a tu propuesta original.
